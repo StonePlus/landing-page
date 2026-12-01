@@ -19,7 +19,7 @@
     "prop-types": "^15.8.1",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
-    "react-photoswipe-gallery": "^3.0.1",
+    "react-photoswipe-gallery": "^4.1.2",
     "react-type-animation": "^3.2.0",
     "rellax": "^1.12.1",
     "swiper": "^11.2.2",
