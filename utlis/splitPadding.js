@@ -1,20 +1,28 @@
-export const splitPadding = ()=>{
-     const addPaddingLeft = () => {
-      document.getElementById("paddingLeft")?.style.paddingLeft = `${
-        (window.innerWidth -
-          document.getElementById("paddingLeftContainer")?.offsetWidth) /
-        2
+export const splitPadding = () => {
+  const addPaddingLeft = () => {
+    const element = document.getElementById("paddingLeft");
+    const container = document.getElementById("paddingLeftContainer");
+
+    if (element && container) {
+      element.style.paddingLeft = `${
+        (window.innerWidth - container.offsetWidth) / 2
       }px`;
-    };
-    const addPaddingRight = () => {
-      document.getElementById("paddingRight")?.style.paddingRight = `${
-        (window.innerWidth -
-          document.getElementById("paddingRightContainer")?.offsetWidth) /
-        2
+    }
+  };
+
+  const addPaddingRight = () => {
+    const element = document.getElementById("paddingRight");
+    const container = document.getElementById("paddingRightContainer");
+
+    if (element && container) {
+      element.style.paddingRight = `${
+        (window.innerWidth - container.offsetWidth) / 2
       }px`;
-    };
-    addPaddingLeft();
-    addPaddingRight();
-    window.addEventListener("resize", addPaddingLeft);
-    window.addEventListener("resize", addPaddingRight);
-}
+    }
+  };
+
+  addPaddingLeft();
+  addPaddingRight();
+  window.addEventListener("resize", addPaddingLeft);
+  window.addEventListener("resize", addPaddingRight);
+};

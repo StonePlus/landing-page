@@ -1,6 +1,6 @@
 "use client";
 import { portfolios5 } from "@/data/portfolio";
-import React, { useEffect, useState } from "react";
+import React, { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Gallery, Item } from "react-photoswipe-gallery";
@@ -12,18 +12,10 @@ const filters = [
 ];
 export default function Portfolio() {
   const [currentCategory, setCurrentCategory] = useState("all");
-  const [filtered, setFiltered] = useState(portfolios5);
-  useEffect(() => {
-    if (currentCategory == "all") {
-      setFiltered(portfolios5);
-    } else {
-      setFiltered(
-        [...portfolios5].filter((elm) =>
-          elm.categories.includes(currentCategory)
-        )
-      );
-    }
-  }, [currentCategory]);
+  const filtered =
+    currentCategory === "all"
+      ? portfolios5
+      : portfolios5.filter((elm) => elm.categories.includes(currentCategory));
   return (
     <>
       <div className="container">
@@ -116,3 +108,4 @@ export default function Portfolio() {
     </>
   );
 }
+
