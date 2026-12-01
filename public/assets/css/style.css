@@ -167,8 +167,8 @@ Primary use: Multipurpose Template
    ============================== */
 
 :root {
-  --font-global: "DM Sans", sans-serif;
-  --font-alt: "DM Sans", sans-serif;
+  --font-global: var(--font-dm-sans);
+  --font-alt: var(--font-dm-sans);
   --font-serif: Georgia, "Times New Roman", Times, serif;
   --full-wrapper-margin-x: 30px;
   --container-width: 1350px;
