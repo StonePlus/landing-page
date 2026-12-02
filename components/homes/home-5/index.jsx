@@ -4,7 +4,6 @@ import Link from "next/link";
 import About from "./About";
 import Marquee from "./Marquee";
 
-import Team from "./Team";
 import Service from "./Service";
 import Portfolio from "./Portfolio";
 import NewsLetter from "./NewsLetter";
@@ -145,10 +144,6 @@ export default function Home({ onePage = false, dark = false }) {
         </div>
       </section>
 
-      <section className={`page-section pb-0  scrollSpysection  ${dark ? "bg-dark-1 light-content" : ""} `} id="team">
-        <Team />
-      </section>
-
       <div className="page-section overflow-hidden">
         <Marquee />
       </div>
@@ -251,3 +246,5 @@ export default function Home({ onePage = false, dark = false }) {
     </>
   );
 }
+
+

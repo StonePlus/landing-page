@@ -13,10 +13,10 @@ export default function Service() {
         <div className="container position-relative">
           <div className="row mb-70 mb-sm-50">
             <div className="col-md-8 offset-md-2 col-lg-6 offset-lg-3 text-center">
-              <h2 className="section-title mb-30 mb-sm-20">Our Services.</h2>
+              <h2 className="section-title mb-30 mb-sm-20">Nossas Soluções.</h2>
               <div className="text-gray">
-                In visual design, form is described as the way an artist arranges elements in the entirety of a
-                composition.
+                Soluções em concreto, cimento e pedras naturais para transformar
+                ambientes internos e externos.
               </div>
             </div>
           </div>
@@ -26,7 +26,10 @@ export default function Service() {
         <div className="row mb-n30">
           {/* Services Item*/}
           {services6.map((elm, i) => (
-            <div key={i} className="col-md-6 col-lg-4 d-flex align-items-stretch mb-30">
+            <div
+              key={i}
+              className="col-md-6 col-lg-4 d-flex align-items-stretch mb-30"
+            >
               <div className="services-3-item round text-center">
                 <div className="wow fadeInUpShort" data-wow-offset={50}>
                   <div className="services-3-icon">
