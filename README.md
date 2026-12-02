@@ -1,36 +1,20 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# StonePlus Landing Page
 
-## Getting Started
+StonePlus's concrete-design website, built with Next.js 16 and React 19.
 
-First, run the development server:
+## Development
+
+Install dependencies and start the local server:
 
 ```bash
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000). Run `npm run lint` and `npm run build` to validate changes. Run `npm run start` to serve a production build.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Vercel Production mode
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+Set `UNDER_CONSTRUCTION_ENABLED=true` **only for the Production environment** in Vercel to redirect site pages to `/em-desenvolvimento`. Local and Preview deployments remain available. The development page is accessible while the variable is enabled and returns a 404 when disabled; API routes and static assets remain accessible.
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+Remove or disable the variable and redeploy when the site is ready to go live.
