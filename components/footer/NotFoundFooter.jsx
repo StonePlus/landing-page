@@ -5,6 +5,7 @@ import Link from "next/link";
 
 import FooterSocials from "./FooterSocials";
 
+import { phoneContact } from "@/data/contact";
 import { footerLinks, navigationLinks } from "@/data/footer";
 
 export default function Footer1({ dark = false }) {
@@ -44,7 +45,7 @@ export default function Footer1({ dark = false }) {
             </p>
             <div className="clearlinks">
               <strong>T.</strong>
-              <a href="tel:+18376528800">+1 837 652 8800</a>
+              <a href={phoneContact.telephoneUrl}>{phoneContact.display}</a>
             </div>
             <div className="clearlinks">
               <strong>E.</strong>

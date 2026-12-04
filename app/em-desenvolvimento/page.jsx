@@ -3,6 +3,7 @@ import Link from "next/link";
 
 import AnimatedText from "@/components/common/AnimatedText";
 import Footer from "@/components/footer/Footer";
+import { phoneContact } from "@/data/contact";
 
 export const metadata = {
   title: "StonePlus — Em desenvolvimento",
@@ -66,14 +67,15 @@ export default function UnderDevelopmentPage() {
                           className="mb-50 mb-sm-30 wow fadeInUp"
                           data-wow-delay=".2s"
                         >
-                          Enquanto isso, fale com nossa equipe pelo WhatsApp.
+                          Enquanto isso, fale com nossa equipe pelo WhatsApp:{" "}
+                          {phoneContact.display}
                         </p>
                         <div
                           className="wow fadeInUpShort"
                           data-wow-delay=".57s"
                         >
                           <a
-                            href="https://wa.me/558532602501"
+                            href={phoneContact.whatsappUrl}
                             className="link-hover-anim link-circle-1 align-middle"
                             target="_blank"
                             rel="noopener noreferrer"

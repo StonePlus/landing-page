@@ -1,3 +1,11 @@
+const phoneDigits = "5585998021480";
+
+export const phoneContact = {
+  display: "+55 (85) 99802-1480",
+  telephoneUrl: `tel:+${phoneDigits}`,
+  whatsappUrl: `https://wa.me/${phoneDigits}`,
+};
+
 export const contactItems = [
   {
     iconClass: "mi-location",
@@ -22,9 +30,9 @@ export const contactItems = [
   {
     iconClass: "mi-mobile",
     title: "Telefone",
-    text: "+55 85 3260-2501",
+    text: phoneContact.display,
     link: {
-      url: "tel:+558532602501",
+      url: phoneContact.telephoneUrl,
       text: "Solicite um orçamento",
     },
   },
